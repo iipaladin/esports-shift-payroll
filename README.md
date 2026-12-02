@@ -6,6 +6,8 @@
 从一家连锁电竞馆的真实运营需求出发，经过十余轮业务迭代打磨：老板不懂技术，
 但要求"看得清、改得快、算得准、能导表"——这套系统就是围绕这三个字长出来的。
 
+技术复盘：[《我用 Next.js 16 给电竞馆做了套排班工资系统：从 localStorage 到 MySQL，踩了 7 个坑》](https://juejin.cn/post/7714351960786812979)
+
 ![tech](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
 ![tech](https://img.shields.io/badge/React-19-087ea4?logo=react)
 ![tech](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)
